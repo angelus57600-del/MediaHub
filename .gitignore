@@ -1,0 +1,7 @@
+mediahub_rs/target/
+__pycache__/
+*.pyc
+*.tmp
+build/
+dist/
+*.spec
