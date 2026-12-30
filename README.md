@@ -51,7 +51,12 @@
 ## Téléchargement et compilation multi-OS
 
 - **Windows (64 bits)** : téléchargez directement [`MediaHub.exe`](MediaHub.exe) (binaire autonome sans dépendance externe).
-- **macOS (Intel & Apple Silicon) et Linux** : compilables automatiquement via le workflow GitHub Actions [`.github/workflows/build.yml`](.github/workflows/build.yml) ou localement :
+- **Linux (x64)** : `MediaHub-Linux-x64.tar.gz`. Extraire puis lancer `./MediaHub/MediaHub`.
+- **macOS** : `MediaHub-macOS-AppleSilicon.zip` (puces M1 et suivantes) ou `MediaHub-macOS-Intel.zip`. Extraire puis ouvrir `MediaHub.app`. L'application n'est pas signée par Apple : au premier lancement, autorisez-la dans *Réglages Système > Confidentialité et sécurité*.
+
+Ces paquets sont fabriqués par GitHub Actions ([`build.yml`](.github/workflows/build.yml)). Ils sont disponibles dans l'onglet **Actions** (connexion GitHub requise) et joints aux [Releases](https://github.com/angelus57600-del/MediaHub/releases) à chaque nouvelle étiquette `v*`.
+
+Pour compiler localement :
 
 ```bash
 cd mediahub_rs
